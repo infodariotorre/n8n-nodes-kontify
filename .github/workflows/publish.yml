@@ -60,6 +60,8 @@ on:
       # Matches 0.1.0, 1.2.3, 2.0.0-rc.1, etc.
       # See "TAG CONVENTION" above if you prefer tags with a "v" prefix.
       - '*.*.*'
+  # also by hand: Actions → Publish → Run workflow (publishes the version written in package.json)
+  workflow_dispatch:
 
 jobs:
   publish:
